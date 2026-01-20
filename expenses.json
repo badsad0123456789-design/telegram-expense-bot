@@ -31,6 +31,14 @@
       "category": "subscribe",
       "comment": "Yandex plus",
       "date": "2026-01-20T19:05:43.4684016+05:00"
+    },
+    {
+      "id": 5,
+      "user_id": 1000386077,
+      "amount": 400,
+      "category": "Zheng’s-huilo",
+      "comment": "",
+      "date": "2026-01-20T19:47:05.5595899+05:00"
     }
   ]
 }

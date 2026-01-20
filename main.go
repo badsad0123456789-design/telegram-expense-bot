@@ -1,22 +1,17 @@
 package main
 
 import (
-	"flag"
 	"log"
+	"os"
 )
 
 func main() {
 	// Получаем токен из аргументов командной строки
-	token := flag.String("token", "", "Telegram Bot Token")
-	flag.Parse()
-
-	if *token == "" {
-		log.Fatal("❌ Токен не указан. Используйте: go run main.go -token=ВАШ_ТОКЕН")
-	}
-
+	token := os.Getenv("bot_token")
+	//token := "8548189699:AAG3k2Vn5wdB_tjL6uxS3x7GVvQvXtamEtQ"
 	// Создаем бота
-	bot := NewExpenseBot(*token)
-	
+	bot := NewExpenseBot(token)
+
 	log.Println("🤖 Бот для учета расходов запущен...")
 	log.Println("📝 Команды:")
 	log.Println("   /start - начало работы")
